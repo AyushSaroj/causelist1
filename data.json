@@ -1,0 +1,222 @@
+{
+ "lists": {
+  "2026-12-17": {
+   "checked": [
+    {
+     "court": "Delhi High Court",
+     "note": "Read in full: Advance cause list, Regular matters, Final matters (Original Side), Supplementary lists 1, 2 and 3, Old targeted matters — no hits. Main 'Sitting of Benches' list: only the first part (Courts 1–34) could be read before the court's server failed; the rest was not checked.",
+     "ok": false
+    },
+    {
+     "court": "Supreme Court",
+     "note": "Only the Court No. 18 list was found and checked (no hits). Other courts' lists could not be located.",
+     "ok": false
+    },
+    {
+     "court": "CAT",
+     "note": "No CAT matter in your sheet had this date as its next date.",
+     "ok": true
+    }
+   ],
+   "date": "2026-12-17",
+   "generatedAt": "2026-12-18T03:35:00+05:30",
+   "items": [],
+   "summary": "Checked after the day. None of your numbered matters found in the Delhi HC lists that could be read.",
+   "upcoming": []
+  },
+  "2026-12-18": {
+   "checked": [
+    {
+     "court": "Delhi High Court",
+     "note": "Read in full, no hits: Cause List of Sitting of Benches (all 1.3 million characters), Advance list, Supplementary lists 1 and 2, Old targeted matters, Deletion note. Name-only matches were different cases (Kamal Kumar Kalia; Kamal Kumar Gupta; NCCF vs Prem Shankar). Could not be read (court server error): Regular matters, Final matters (Original Side), Judgment pronouncements.",
+     "ok": false
+    },
+    {
+     "court": "Supreme Court",
+     "note": "Not checked: the court-wise list files could not be located.",
+     "ok": false
+    },
+    {
+     "court": "CAT",
+     "note": "CAT site needs a full browser; matter flagged from the next date in your sheet.",
+     "ok": false
+    }
+   ],
+   "date": "2026-12-18",
+   "generatedAt": "2026-12-18T09:15:00+05:30",
+   "items": [
+    {
+     "bench": "Principal Bench",
+     "caseNo": "P.T. 261/2026",
+     "court": "CAT",
+     "item": "—",
+     "parties": "Sanjay vs UOI & Ors.",
+     "stage": "Next date per your office sheet; not checked against the CAT list"
+    }
+   ],
+   "summary": "Rechecked at 9 am. None of your numbered matters are in today's Delhi High Court lists that could be read.",
+   "upcoming": [
+    {
+     "caseNo": "O.A. 1622/2026",
+     "court": "CAT",
+     "date": "21.12.2026",
+     "title": "All India Association of Superintendents of Central Tax vs UOI"
+    },
+    {
+     "caseNo": "Diary No. 10566/2026",
+     "court": "CAT",
+     "date": "22.12.2026",
+     "title": "Sahil vs UOI"
+    }
+   ]
+  },
+  "2026-12-21": {
+   "checked": [
+    {
+     "court": "Delhi High Court",
+     "note": "Read in full for 21.12.2026: Cause List of Sitting of Benches (incl. supplementary portion), Advance list, Supplementary lists 1 and 2, Regular matters, Final matters (Original Side), Old targeted matters, Judgment pronouncements, Deletion note. Only W.P.(C) 11975/2026 found. Possible name match to confirm: 'Kamal Kumar v. Energy Efficiency Services Ltd', O.M.P.(COMM) 550/2026, Court 43, Item 19.",
+     "ok": true
+    },
+    {
+     "court": "Supreme Court",
+     "note": "Monday's list not yet published.",
+     "ok": false
+    },
+    {
+     "court": "CAT",
+     "note": "CAT site needs a full browser; matter flagged from the next date in your sheet.",
+     "ok": false
+    }
+   ],
+   "date": "2026-12-21",
+   "generatedAt": "2026-12-19T21:45:00+05:30",
+   "items": [
+    {
+     "adjournment": "cmpraveenkumar.dhc@gov.in, annu.255@dhc.nic.in",
+     "advocates": [
+      "Sushant Singh (petitioner)",
+      "Shiv Bhatt (respondent)"
+     ],
+     "bench": "Court No. 41, Division Bench-VI",
+     "board": [
+      {
+       "from": "1",
+       "name": "Advance list",
+       "to": "60"
+      },
+      {
+       "from": "61",
+       "name": "Supplementary list",
+       "to": "92"
+      },
+      {
+       "from": "1",
+       "name": "Regular list",
+       "to": "2"
+      }
+     ],
+     "caseNo": "W.P.(C) 11975/2026",
+     "cms": [
+      "CM APPL. 55618/2026",
+      "CM APPL. 55619/2026",
+      "CM APPL. 55620/2026",
+      "CM APPL. 77127/2026"
+     ],
+     "court": "DHC",
+     "courtNo": "41",
+     "courtNotes": "Compilations to be filed 24 hours in advance. The supplementary list is taken up first; the advance list is called at 4:00 PM if the supplementary list is not finished by then. Dress code applies to physical and virtual appearance.",
+     "heading": "For Admission",
+     "item": "73",
+     "judges": "Division Bench-VI: Hon'ble Mr. Justice C. Hari Shankar & Hon'ble Ms. Justice Nivedita Anil Sharma",
+     "listName": "Supplementary List of Court 41 (printed with the main cause list; not one of the separately numbered Supplementary Lists 1 and 2)",
+     "listRange": {
+      "from": "61",
+      "name": "Supplementary list",
+      "to": "92"
+     },
+     "listUrl": "https://delhihighcourt.nic.in/files/2026-12/cause-list/c_21122026.pdf",
+     "parties": "Deepika vs Union of India & Anr.",
+     "remarks": "Confirmed on the court's online cause list (judge-wise) on 19 Dec, 9:45 pm.",
+     "stage": "For Admission",
+     "vc": {
+      "link": "https://dhcvirtualcourt.webex.com/meet/dhcvirtualcourt19",
+      "meeting": "1660 83 0007",
+      "password": ""
+     }
+    },
+    {
+     "bench": "Principal Bench, New Delhi",
+     "caseNo": "O.A. 1622/2026",
+     "court": "CAT",
+     "item": "—",
+     "parties": "All India Association of Superintendents of Central Tax & Ors. vs UOI & Ors.",
+     "remarks": "Sheet note: file the counter-reply before this hearing.",
+     "stage": "Next date per your office sheet; not checked against the CAT list"
+    }
+   ],
+   "summary": "W.P.(C) 11975/2026 (Deepika) is listed before Division Bench-VI in Monday's supplementary list. CAT matter shown from your office sheet.",
+   "upcoming": [
+    {
+     "caseNo": "Diary No. 10566/2026",
+     "court": "CAT",
+     "date": "22.12.2026",
+     "title": "Sahil vs UOI"
+    }
+   ]
+  },
+  "2026-12-22": {
+   "checked": [
+    {
+     "court": "All courts",
+     "note": "Cause lists for this date are not published yet.",
+     "ok": false
+    }
+   ],
+   "date": "2026-12-22",
+   "expected": true,
+   "generatedAt": "2026-12-18T03:35:00+05:30",
+   "items": [
+    {
+     "bench": "Principal Bench",
+     "caseNo": "Diary No. 10566/2026",
+     "court": "CAT",
+     "item": "—",
+     "parties": "Sahil vs UOI",
+     "stage": "Next date per your sheet"
+    }
+   ],
+   "summary": "Expected from your office sheet. The real list replaces this on Monday evening.",
+   "upcoming": []
+  },
+  "2026-12-23": {
+   "checked": [
+    {
+     "court": "All courts",
+     "note": "Cause lists for this date are not published yet.",
+     "ok": false
+    }
+   ],
+   "date": "2026-12-23",
+   "expected": true,
+   "generatedAt": "2026-12-18T03:35:00+05:30",
+   "items": [],
+   "summary": "No matter in your sheet has this as its next date. The real list replaces this on Tuesday evening.",
+   "upcoming": []
+  },
+  "2026-12-24": {
+   "checked": [
+    {
+     "court": "All courts",
+     "note": "Cause lists for this date are not published yet.",
+     "ok": false
+    }
+   ],
+   "date": "2026-12-24",
+   "expected": true,
+   "generatedAt": "2026-12-18T03:35:00+05:30",
+   "items": [],
+   "summary": "No matter in your sheet has this as its next date. Last working day before Christmas (25 Dec) and the winter vacation (26–31 Dec).",
+   "upcoming": []
+  }
+ }
+}
